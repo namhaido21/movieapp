@@ -16,9 +16,9 @@ export default function App() {
   if (!isReady) {
     return (
       <View style={styles.splash}>
-        <Text style={styles.emoji}>🎬</Text>
+        <Text style={styles.emoji}>🍿</Text>
         <Text style={styles.title}>CinemaApp</Text>
-        <ActivityIndicator size="large" color="#FF9EBB" style={{ marginTop: 20 }} />
+        <ActivityIndicator size="large" color="#D4AF37" style={{ marginTop: 20 }} />
         <Text style={styles.sub}>Kết nối Firebase...</Text>
       </View>
     );
@@ -34,9 +34,9 @@ export default function App() {
 const styles = StyleSheet.create({
   splash: {
     flex: 1, justifyContent: 'center', alignItems: 'center',
-    backgroundColor: '#FFF0F5', paddingHorizontal: 24,
+    backgroundColor: '#111111', paddingHorizontal: 24,
   },
   emoji: { fontSize: 72 },
-  title: { fontSize: 32, fontWeight: '900', color: '#FF9EBB', marginTop: 12 },
-  sub:   { color: '#8D6E63', marginTop: 12, fontWeight: '600' },
+  title: { fontSize: 32, fontWeight: '900', color: '#D4AF37', marginTop: 12 },
+  sub:   { color: '#A9A9A9', marginTop: 12, fontWeight: '600' },
 });

@@ -68,7 +68,7 @@ export default function LoginScreen() {
         {/* Header */}
         <View style={styles.topBar}>
           <TouchableOpacity onPress={() => navigation.goBack()} style={styles.backBtn}>
-            <Text style={styles.backIcon}>🌸</Text>
+            <Text style={styles.backIcon}>⬅️</Text>
             <Text style={styles.backText}>Trở lại</Text>
           </TouchableOpacity>
         </View>
@@ -153,7 +153,7 @@ export default function LoginScreen() {
             {loading
               ? <ActivityIndicator color={COLORS.surface} />
               : <Text style={styles.submitText}>
-                  {mode === 'login' ? 'Đăng nhập 💖' : 'Tạo tài khoản 🌸'}
+                  {mode === 'login' ? 'Đăng nhập 🍿' : 'Tạo tài khoản 🎟️'}
                 </Text>}
           </TouchableOpacity>
 
@@ -212,7 +212,7 @@ const styles = StyleSheet.create({
   submitText: { color: COLORS.surface, fontWeight: '900', fontSize: FONTS.sizes.md },
 
   infoBox: {
-    marginTop: 18, backgroundColor: '#FFF8F0', borderRadius: 12,
+    marginTop: 18, backgroundColor: '#1A1A1A', borderRadius: 12,
     borderWidth: 1, borderColor: COLORS.warning, padding: 12,
   },
   infoTitle: { fontWeight: '900', color: '#E65100', marginBottom: 4, fontSize: FONTS.sizes.sm },

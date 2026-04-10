@@ -26,9 +26,9 @@ export async function scheduleShowtimeReminder({ movieTitle, theaterName, startT
     // Chờ 1 giây để UX tự nhiên hơn (sau khi navigate xong)
     setTimeout(() => {
       Alert.alert(
-        '🎬 Đặt vé thành công!',
-        `Phim: ${movieTitle}\nRạp: ${theaterName}\nGiờ chiếu: ${timeStr}\nGhế: ${seatCodes.join(', ')}\n\n🔔 Nhắc nhở: App sẽ gửi push notification nhắc bạn 1 tiếng trước giờ chiếu khi build production.`,
-        [{ text: 'Tuyệt! 💕', style: 'default' }]
+        '🎟️ Đặt vé thành công!',
+        `Phim: ${movieTitle}\nRạp: ${theaterName}\nGiờ chiếu: ${timeStr}\nGhế: ${seatCodes.join(', ')}\n\n🔔 Nhắc nhở: App sẽ gửi push notification nhắc bạn 1 tiếng trước giờ chiếu.`,
+        [{ text: 'Tuyệt! ✨', style: 'default' }]
       );
     }, 800);
 

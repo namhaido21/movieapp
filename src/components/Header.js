@@ -32,7 +32,7 @@ export default function Header({ title, subtitle, showBack = false }) {
           onPress={() => navigation.goBack()}
         >
           <View style={styles.backCircle}>
-            <Text style={styles.backIcon}>🌸</Text>
+            <Text style={styles.backIcon}>⬅️</Text>
           </View>
           <Text style={styles.backText}>Trở lại</Text>
         </TouchableOpacity>
@@ -55,7 +55,7 @@ export default function Header({ title, subtitle, showBack = false }) {
         {isLoggedIn ? (
           <TouchableOpacity style={styles.avatarBtn} onPress={handleLogout}>
             <Text style={styles.avatarText}>
-              {user?.fullName?.charAt(0) || "🎀"}
+              {user?.fullName?.charAt(0) || "👤"}
             </Text>
           </TouchableOpacity>
         ) : (
@@ -63,7 +63,7 @@ export default function Header({ title, subtitle, showBack = false }) {
             style={styles.loginBtn}
             onPress={() => navigation.navigate("Login")}
           >
-            <Text style={styles.loginIcon}>💖</Text>
+            <Text style={styles.loginIcon}>👤</Text>
           </TouchableOpacity>
         )}
       </View>

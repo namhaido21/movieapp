@@ -7,6 +7,7 @@ import { FONTS } from '../../../constants/fonts';
 import MovieController from '../../movie/controllers/MovieController';
 import TicketController from '../controllers/TicketController';
 import { useApp } from '../../../context/AppContext';
+import { scheduleShowtimeReminder } from '../../../core/notifications';
 
 const ROWS = 'ABCDEFGH'.split('');
 const COLS = [1, 2, 3, 4, 5, 6, 7, 8];
@@ -69,6 +70,14 @@ export default function SeatBookingScreen() {
       return;
     }
     navigation.replace('TicketDetail', { ticketId: res.ticket.id, justBooked: true });
+    
+    // Gửi thông báo thành công / đặt nhắc nhở
+    scheduleShowtimeReminder({
+      movieTitle: showtime.movieTitle,
+      theaterName: showtime.theaterName,
+      startTime: showtime.startTime,
+      seatCodes: selected,
+    });
   };
 
   const handleBook = () => {

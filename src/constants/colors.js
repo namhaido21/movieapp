@@ -1,18 +1,18 @@
 // @shared constants/colors.js
 export const COLORS = {
-  primary:    '#FF9EBB', // Pastel pink
-  secondary:  '#FFD1DC', // Baby pink
-  background: '#FFF0F5', // Lavender blush / very light pink
-  surface:    '#FFFFFF',
+  primary:    '#D4AF37', // Luxury Metallic Gold
+  secondary:  '#C5A059', // Darker Gold
+  background: '#111111', // Matte Black
+  surface:    '#1C1C1E', // Very Dark Gray Surface
   text: {
-    primary:   '#5D4037', // Brownish (cute contrast)
-    secondary: '#8D6E63',
-    light:     '#D7CCC8',
+    primary:   '#FFFFFF', // White text
+    secondary: '#A9A9A9', // Light Gray text
+    light:     '#7A7A7A',
     white:     '#FFFFFF',
   },
-  success:  '#A8E6CF', // Pastel mint
-  error:    '#FFB7B2', // Pastel orange/red
-  warning:  '#FFDAC1', // Pastel orange
-  border:   '#FFE4E1', // Misty rose
-  overlay:  'rgba(93, 64, 55, 0.2)', // Brownish overlay
+  success:  '#4CD964', 
+  error:    '#FF3B30', 
+  warning:  '#FFCC00', 
+  border:   '#333333', 
+  overlay:  'rgba(0, 0, 0, 0.8)', 
 };
